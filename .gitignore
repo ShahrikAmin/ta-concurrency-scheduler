@@ -1,0 +1,4 @@
+# Ignore temp and editor files
+*.tmp
+.vscode/
+~*

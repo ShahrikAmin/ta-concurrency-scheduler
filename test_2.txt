@@ -1,0 +1,5 @@
+# Compiling the provided C++ file
+g++ interrupts_101155583_101276841.cpp -I ./ -o sim
+
+# Running the compiled program with input data and the FCFS scheduling algorithm
+./sim priority input_data_8.txt

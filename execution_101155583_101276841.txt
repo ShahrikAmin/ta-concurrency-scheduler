@@ -1,0 +1,39 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                0 |   2 |       NEW |      READY |
+|                0 |   2 |     READY |    RUNNING |
+|                2 |   5 |       NEW |      READY |
+|                8 |   3 |       NEW |      READY |
+|               20 |   2 |   RUNNING |    WAITING |
+|               20 |   5 |     READY |    RUNNING |
+|               25 |   2 |   WAITING |      READY |
+|               70 |   5 |   RUNNING |    WAITING |
+|               70 |   3 |     READY |    RUNNING |
+|               80 |   5 |   WAITING |      READY |
+|               85 |   3 |   RUNNING |    WAITING |
+|               85 |   2 |     READY |    RUNNING |
+|               91 |   3 |   WAITING |      READY |
+|              105 |   2 |   RUNNING |    WAITING |
+|              105 |   5 |     READY |    RUNNING |
+|              110 |   2 |   WAITING |      READY |
+|              155 |   5 |   RUNNING |    WAITING |
+|              155 |   3 |     READY |    RUNNING |
+|              165 |   5 |   WAITING |      READY |
+|              170 |   3 |   RUNNING |    WAITING |
+|              170 |   2 |     READY |    RUNNING |
+|              176 |   3 |   WAITING |      READY |
+|              190 |   2 |   RUNNING |    WAITING |
+|              190 |   5 |     READY |    RUNNING |
+|              195 |   2 |   WAITING |      READY |
+|              240 |   5 |   RUNNING |    WAITING |
+|              240 |   3 |     READY |    RUNNING |
+|              250 |   5 |   WAITING |      READY |
+|              255 |   3 |   RUNNING |    WAITING |
+|              255 |   2 |     READY |    RUNNING |
+|              261 |   3 |   WAITING |      READY |
+|              270 |   2 |   RUNNING | TERMINATED |
+|              270 |   5 |     READY |    RUNNING |
+|              320 |   5 |   RUNNING | TERMINATED |
+|              320 |   3 |     READY |    RUNNING |
+|              325 |   3 |   RUNNING | TERMINATED |

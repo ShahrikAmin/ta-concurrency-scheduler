@@ -1,0 +1,75 @@
+
+Introduction:
+In this report, we analyze the observations in partb and the potential issues of deadlock and livelock that may arise in the Part 2c implementation of the TA process marking system. 
+
+
+
+Part 2b observations:
+
+
+
+
+ 1. Execution Behaviour: 
+ In order to retrieve and mark student records, all teaching assistants simultaneously accessed the shared memory.
+ Since the TAs finished their assignments on their own, there was neither deadlock nor livelock.
+ Every TA graded every student three times in a row. 
+
+ 
+ 
+  2. Concurrency: -
+   Because semaphores permit shared access, multiple TAs were able to access the shared memory at the same time. 
+   The output revealed that various TAs' progress overlapped without any interference. 
+   
+   
+   3. Performance: 
+   
+   Although there was some variation in completion times, the random delays guaranteed fairness in execution. 
+   Depending on their sporadic delays, each TA completed marking at a different time.
+
+
+   Part2c: 
+   1. Execution Behaviour: 
+   The output demonstrated that every TA had completed their cycles and marked every student three times.
+   Deadlock or livelock was avoided because to the semaphore protocol's successful acquisition of the `j` and `j+1` semaphores. 
+   
+    2. Performance: 
+     Some TAs encountered longer delays than Part 2b because to the stringent lockout and retry procedure. 
+     Since all TAs eventually finished marking, the execution order was fair despite not being deterministic.
+   
+    3. Synchronization:
+    Even in the absence of semaphores, the retry system with delays kept any TA from starving. 
+     Strict semaphore locking prevented more than one TA from accessing the shared memory at once. 
+     
+ 
+
+
+
+Conditions to Prevent Livelock or Deadlock:
+
+
+1. Random Delays: By retrying semaphores at the same time, random delays before retrying made sure that processes did not get stuck in a livelock.
+
+2. Appropriate Resource Management: To avoid resource contention, semaphores and shared memory access were controlled separately for every TA.
+
+3. No Circular Wait: TAs broke the circular wait condition by releasing their semaphores in the event that the next necessary semaphore was not available.
+
+ Execution Order Comparison:
+Section 2b:
+  The same student was simultaneously accessed and marked by many TAs.
+  Because of shared access, the execution order was less restricted.
+
+Part 2c: 
+Strict resource locking was used by each TA to mark students separately.
+  One TA at a time was guaranteed to access the shared memory thanks to serialised execution.
+
+
+
+To sum up, neither implementation experienced livelock or deadlock. Both deadlock and livelock are potential risks. Stricter synchronisation and fairness were guaranteed by the Part 2c code method, but serialised access resulted in higher execution durations. 
+The Part 2b strategy put speed and concurrent access first, although it ran the danger of marking overlap.
+
+
+
+
+
+
+
